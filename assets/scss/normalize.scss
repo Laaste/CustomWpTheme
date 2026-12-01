@@ -58,7 +58,14 @@ $configNormalize: true !default;
 	{
 		text-decoration: none;
 		cursor: pointer;
-		transition: all .2s linear;
+	}
+
+	:where(body.loaded)
+	{
+		a
+		{
+			transition: all .2s linear;
+		}
 	}
 
 	button

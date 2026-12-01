@@ -1266,6 +1266,9 @@ form {
 a {
   text-decoration: none;
   cursor: pointer;
+}
+
+:where(body.loaded) a {
   transition: all 0.2s linear;
 }
 

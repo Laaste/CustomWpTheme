@@ -2321,6 +2321,8 @@ function bindScrollFixedTranslateY($element, maxTranslateConfig, offsets)
 
 $(window).on('load', function()
 {
+	$('body').addClass('loaded');
+
 	const updateConfBox = bindScrollFixedTranslateY(
 		$('.conf__box__left'),
 		null,
