@@ -709,6 +709,7 @@ add_action('acf/init', function()
 						'type' => 'post_object',
 						'post_type' => ['page'], // tylko strony
 						'return_format' => 'id',
+						'allow_null' => 1,
 					],
 				],
 				'location' => [
